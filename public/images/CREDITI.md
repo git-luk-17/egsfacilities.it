@@ -7,8 +7,9 @@ Scaricate il 7 dicembre 2026, ridimensionate a 1600 px di larghezza (hero 2000 p
 | File | Autore | Pagina originale |
 |---|---|---|
 | hero.jpg | Spencer DeMera | https://unsplash.com/photos/nOahWjGmByI |
-| servizi/prodotti-chimici.jpg | Julia Koblitz | https://unsplash.com/photos/RlOAwXt2fEA |
+| servizi/prodotti-chimici-magazzino.jpg | Mark Owen Wilkinson Hughes | https://unsplash.com/photos/uyeaVweMYKE |
 | servizi/materie-prime.jpg | Austin Santaniello | https://unsplash.com/photos/KMpp9_RKLrw |
 | servizi/gestione-impianti.jpg | Roger Starnes Sr | https://unsplash.com/photos/zkbLq_1aXgM |
 | servizi/digestato.jpg | Wolfgang Weiser | https://unsplash.com/photos/pZwdQXQsCOk |
-| servizi/sviluppo-impianti.jpg | Abby Anaday | https://unsplash.com/photos/Nnn2Dc6niVU |
+| servizi/sviluppo-accordo.jpg | Warren | https://unsplash.com/photos/J33qmCVr02A |
+| servizi/realizzazione-impianti.jpg | JGC Indonesia | https://unsplash.com/photos/Qwbp-R9Apxg |

@@ -42,7 +42,7 @@ export const servizi: Servizio[] = [
     breve: "Additivi e prodotti di processo per il corretto funzionamento degli impianti a biomasse.",
     descrizione:
       "Forniamo i prodotti chimici necessari al buon funzionamento degli impianti di biogas e biometano, selezionati presso produttori qualificati e consegnati dove servono.",
-    immagine: { src: "/images/servizi/prodotti-chimici.jpg", alt: "Tecnica di laboratorio che analizza campioni con una pipetta" },
+    immagine: { src: "/images/servizi/prodotti-chimici-magazzino.jpg", alt: "Bancali ordinati di sacchi di prodotti chimici pronti per la consegna" },
   },
   {
     slug: "materie-prime",
@@ -74,7 +74,15 @@ export const servizi: Servizio[] = [
     breve: "Mettiamo in contatto investitori, proprietari di terreni e titolari di autorizzazioni.",
     descrizione:
       "Affianchiamo le società che vogliono realizzare impianti di energia rinnovabile: dalla ricerca di terreni e autorizzazioni alla consulenza nella realizzazione, in particolare per gli impianti a biomasse.",
-    immagine: { src: "/images/servizi/sviluppo-impianti.jpg", alt: "Pale eoliche in un terreno agricolo" },
+    immagine: { src: "/images/servizi/sviluppo-accordo.jpg", alt: "Due persone si stringono la mano in un campo di grano" },
+  },
+  {
+    slug: "realizzazione-impianti",
+    titolo: "Gestione realizzazione impianti",
+    breve: "Coordiniamo la costruzione dell'impianto, dal cantiere alla messa in esercizio.",
+    descrizione:
+      "Seguiamo la realizzazione dell'impianto per conto del committente: coordinamento delle imprese e dei fornitori, controllo di tempi e costi, verifiche in cantiere fino all'avviamento e alla messa in esercizio.",
+    immagine: { src: "/images/servizi/realizzazione-impianti.jpg", alt: "Vista aerea di un cantiere con un grande serbatoio circolare in costruzione" },
   },
 ];
 
