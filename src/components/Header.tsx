@@ -7,7 +7,7 @@ export default function Header() {
     <header className="border-b border-stone-200 bg-white">
       <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-6 py-4">
         <Link href="/" aria-label={`${azienda.nome}, home`}>
-          <Image src="/brand/logo.svg" alt={azienda.nome} width={248} height={56} priority />
+          <Image src="/brand/logo.svg" alt={azienda.nome} width={253} height={56} priority />
         </Link>
         <nav className="flex flex-wrap gap-6 text-sm text-stone-700">
           {navigazione.map((v) => (
