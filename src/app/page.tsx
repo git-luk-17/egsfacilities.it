@@ -1,10 +1,20 @@
+import Image from "next/image";
 import Link from "next/link";
-import { azienda, servizi, valori } from "@/content/site";
+import { azienda, immagineHero, servizi, valori } from "@/content/site";
 
 export default function Home() {
   return (
     <>
-      <section className="bg-brand-900 text-white">
+      <section className="relative isolate overflow-hidden bg-brand-900 text-white">
+        <Image
+          src={immagineHero.src}
+          alt={immagineHero.alt}
+          fill
+          preload
+          sizes="100vw"
+          className="-z-10 object-cover"
+        />
+        <div className="absolute inset-0 -z-10 bg-brand-900/70" aria-hidden="true" />
         <div className="mx-auto max-w-6xl px-6 py-24">
           <h1 className="max-w-3xl text-4xl font-semibold leading-tight sm:text-5xl">
             Forniture e servizi per impianti di biogas e biometano
@@ -28,9 +38,20 @@ export default function Home() {
         <h2 className="text-2xl font-semibold text-brand-900">Cosa facciamo</h2>
         <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {servizi.map((s) => (
-            <Link key={s.slug} href={`/servizi#${s.slug}`} className="rounded-lg border border-stone-200 p-6 hover:border-brand-600">
-              <h3 className="font-semibold text-stone-900">{s.titolo}</h3>
-              <p className="mt-2 text-sm text-stone-600">{s.breve}</p>
+            <Link key={s.slug} href={`/servizi#${s.slug}`} className="overflow-hidden rounded-lg border border-stone-200 hover:border-brand-600">
+              <div className="relative aspect-[3/2]">
+                <Image
+                  src={s.immagine.src}
+                  alt={s.immagine.alt}
+                  fill
+                  sizes="(min-width: 1024px) 352px, (min-width: 640px) 50vw, 100vw"
+                  className="object-cover"
+                />
+              </div>
+              <div className="p-6">
+                <h3 className="font-semibold text-stone-900">{s.titolo}</h3>
+                <p className="mt-2 text-sm text-stone-600">{s.breve}</p>
+              </div>
             </Link>
           ))}
         </div>
