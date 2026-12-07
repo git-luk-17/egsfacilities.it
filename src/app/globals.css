@@ -1,14 +1,17 @@
 @import "tailwindcss";
 
-/* Colori provvisori: da sostituire con quelli del logo */
+/* Colori del logo Eco Green Solution */
 @theme {
-  --color-brand-50: #f1f8f3;
-  --color-brand-100: #dcefe1;
-  --color-brand-600: #2f7d4a;
-  --color-brand-700: #24663b;
-  --color-brand-800: #1d5131;
-  --color-brand-900: #173f27;
-  --font-sans: var(--font-geist-sans);
+  --color-brand-50: #edf2f5;   /* sfondo chiaro del logo */
+  --color-brand-100: #dcebe0;
+  --color-brand-500: #6aa33e;  /* verde foglia */
+  --color-brand-600: #569767;  /* verde medio */
+  --color-brand-700: #1f6b47;
+  --color-brand-800: #125b3c;  /* verde scuro del marchio */
+  --color-brand-900: #0d4329;
+  --color-acqua: #50b4eb;      /* azzurro goccia */
+  --color-sole: #feae0d;       /* giallo sole */
+  --font-sans: var(--font-barlow);
 }
 
 body {
