@@ -41,8 +41,8 @@ export default function Home() {
             <Link key={s.slug} href={`/servizi#${s.slug}`} className="overflow-hidden rounded-lg border border-stone-200 hover:border-brand-600">
               <div className="relative aspect-[3/2]">
                 <Image
-                  src={s.immagine.src}
-                  alt={s.immagine.alt}
+                  src={s.immagini[0].src}
+                  alt={s.immagini[0].alt}
                   fill
                   sizes="(min-width: 1024px) 352px, (min-width: 640px) 50vw, 100vw"
                   className="object-cover"
