@@ -1,9 +1,8 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
-  cacheComponents: true,
-  partialPrefetching: true,
+  // cacheComponents e partialPrefetching disattivati: non ancora supportati
+  // dall'adattatore Cloudflare (OpenNext). Il sito non li usa.
   turbopack: {
     rules: {
       "*.css": {
@@ -15,3 +14,5 @@ const nextConfig: NextConfig = {
 };
 
 export default nextConfig;
+
+import('@opennextjs/cloudflare').then(m => m.initOpenNextCloudflareForDev());

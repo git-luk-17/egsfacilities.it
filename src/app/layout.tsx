@@ -11,6 +11,9 @@ export const metadata: Metadata = {
   title: { default: `${azienda.nome} | ${azienda.payoff}`, template: `%s | ${azienda.nome}` },
   description:
     "Prodotti chimici, materie prime, gestione e manutenzione per impianti di biogas e biometano.",
+  // Fase di anteprima: chiede ai motori di ricerca di non indicizzare il sito.
+  // TOGLIERE quando si pubblica la versione definitiva su egsfacilities.it.
+  robots: { index: false, follow: false },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

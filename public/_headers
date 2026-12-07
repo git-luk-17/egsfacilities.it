@@ -1,0 +1,9 @@
+# https://developers.cloudflare.com/workers/static-assets/headers
+# https://opennext.js.org/cloudflare/caching#static-assets-caching
+/_next/static/*
+  Cache-Control: public,max-age=31536000,immutable
+
+# Anteprima: chiede a Google di non indicizzare il sito. TOGLIERE quando si pubblica su egsfacilities.it
+/*
+  X-Robots-Tag: noindex, nofollow
+
